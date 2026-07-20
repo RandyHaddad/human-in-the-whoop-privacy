@@ -1,8 +1,8 @@
-# Codex WHOOP Pet Privacy Policy
+# Human in the Whoop Privacy Policy
 
 Effective July 19, 2026
 
-Codex WHOOP Pet is an experimental, local integration that uses a user's WHOOP data to control visual states of a Codex desktop pet. This policy explains what the integration accesses and how that information is handled.
+Human in the Whoop is an experimental, local integration that uses a user's WHOOP data to control visual states of a Codex desktop pet. This policy explains what the integration accesses and how that information is handled.
 
 ## Information accessed
 
